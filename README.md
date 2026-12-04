@@ -86,13 +86,13 @@ L’interprétation du plan factoriel s’appuie sur les **cos²**, qui renseign
 
 ## Captures d’écran
 
-### Tableau de bord
+### Tableau de bord GTM
 
-![Tableau de bord GTM](https://godwin-elie-portfolio.vercel.app/_next/image?url=%2Fprojets%2Fgtm%2Fdashboard.png&w=1920&q=75)
+![Tableau de bord GTM](https://godwin-elie-portfolio.vercel.app/_next/image?q=75&url=%2Fimages%2Fprojects%2Fgtm-dashboard-demo.png&w=3840)
 
-### Modèle relationnel
+### Modèle relationnel GTM
 
-![Modèle relationnel GTM](https://godwin-elie-portfolio.vercel.app/_next/image?url=%2Fprojets%2Fgtm%2Fschema.png&w=1920&q=75)
+![Modèle relationnel GTM](https://godwin-elie-portfolio.vercel.app/_next/image?q=75&url=%2Fimages%2Fprojects%2Fgtm-mld.png&w=3840)
 
 ### Analyse ACP
 
